@@ -1,7 +1,6 @@
 # query-rewriter
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-query-rewriter)](https://pypi.org/project/trysac-query-rewriter/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-query-rewriter)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u019-query-rewriter/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u019-query-rewriter/actions/workflows/ci.yml)
 
 Rewrite and expand retrieval queries with multi-query, HyDE and step-back prompts through the canonical LLM port, plus a no-model synonym expansion.
@@ -12,10 +11,12 @@ Short or ambiguous queries miss passages that use different words. Ad hoc rewrit
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-query-rewriter
+pip install "git+https://github.com/Trysac/u019-query-rewriter"
 # or
-uv add trysac-query-rewriter
+uv add "git+https://github.com/Trysac/u019-query-rewriter"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
